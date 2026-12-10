@@ -3,6 +3,7 @@
   "private": true,
   "description": "Landing de Sektor — sitio estático + función de contacto",
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "nodemailer": "^7.0.0"
   }
 }
